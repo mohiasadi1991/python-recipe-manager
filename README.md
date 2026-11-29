@@ -8,7 +8,7 @@ def load_recipes():
         try:
             return json.loads(FILE.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
-            print("Warning: Recipe file is invalid.")
+            print("Warning: Recipe file is invali.")
     return []
 
 def save_recipes(recipes):
